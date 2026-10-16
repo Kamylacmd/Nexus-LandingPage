@@ -1,0 +1,17 @@
+@keyframes float-orbit-left {
+  from {
+    transform: rotate(0deg) translateX(-12px) rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg) translateX(-12px) rotate(-360deg);
+  }
+}
+
+@keyframes float-orbit-right {
+  from {
+    transform: rotate(0deg) translateX(12px) rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg) translateX(12px) rotate(-360deg);
+  }
+}
