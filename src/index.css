@@ -66,6 +66,7 @@
     --cyBlue: #00F0FF;
     --drop-shadow-blue: 0 0.6rem 0.75rem #00eeff62;
     --cyPink: #FF00A0;
+    --cyPurple: #7000FF;
     --li-color: #A39FC6;
     --grad-span: linear-gradient(90deg,rgba(0, 240, 255, 1) 0%, rgba(255, 0, 160, 1) 50%, rgba(204, 255, 0, 1) 100%);;
     --foreground: oklch(0.145 0 0);
